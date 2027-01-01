@@ -103,7 +103,7 @@ jobs:
             rm -fv versions.json
           fi
       - name: Configure AWS credentials
-        uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # 6.3.2
+        uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # 6.3.3
         with:
           # this job only reads the bucket; the write-capable role is reserved for the
           # upload jobs and deploy-schema
@@ -220,7 +220,7 @@ jobs:
         with:
           name: versions
       - name: Configure AWS credentials
-        uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # 6.3.2
+        uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # 6.3.3
         with:
           role-to-assume: ${{ env.aws_deploy_role_arn }}
           aws-region: ${{ env.aws_region }}
@@ -248,7 +248,7 @@ jobs:
         with:
           name: nightlies
       - name: Configure AWS credentials
-        uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # 6.3.2
+        uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # 6.3.3
         with:
           role-to-assume: ${{ env.aws_deploy_role_arn }}
           aws-region: ${{ env.aws_region }}
